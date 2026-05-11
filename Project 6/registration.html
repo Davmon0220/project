@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Tax Solutions | Client Portal Registration</title>
+  <link href="css/style.css" type="text/css" rel="stylesheet"/>
+</head>
+<body>
+
+  <header>
+    <h1>Smart Tax Solutions</h1>
+    <p>Secure Client Portal Registration</p>
+  </header>
+
+  <nav>
+      <a href="homepage.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="registration.html">Registration</a>
+      <a href="pricing.html">Pricing</a>
+  </nav>
+
+  <div class="container">
+      <section class="card">
+  <main>
+    <h2>Create Your Account</h2>
+    <p>
+      Register to upload tax documents, track your return status,
+      and communicate with your tax preparer.
+    </p>
+    <div class="preview-box" id="livePreview"></div>
+
+    <form action="registration-success.html" method="post">
+
+      <fieldset>
+        <legend>Account Information</legend>
+
+        <label for="username">Username:</label><br>
+        <input type="text" id="username" name="username"
+               placeholder="Choose a username" required><br><br>
+
+        <label for="email">Email Address:</label><br>
+        <input type="email" id="email" name="email"
+               placeholder="name@example.com" required><br><br>
+
+        <label for="password">Password:</label><br>
+        <input type="password" id="password" name="password"
+               placeholder="Create a secure password" required><br><br>
+      </fieldset>
+
+      <fieldset>
+        <legend>Tax Filing Information</legend>
+
+        <label for="taxYear">Tax Year:</label><br>
+        <select id="taxYear" name="taxYear" required>
+          <option value="">-- Select Tax Year --</option>
+          <option value="2025">2025</option>
+          <option value="2024">2024</option>
+          <option value="2023">2023</option>
+        </select><br><br>
+
+        <label for="filingType">Filing Type:</label><br>
+        <select id="filingType" name="filingType" required>
+          <option value="">-- Select Filing Type --</option>
+          <option value="w2">W-2</option>
+          <option value="w2_dependents">W-2 with Dependents</option>
+          <option value="self_employed">Self-Employed</option>
+          <option value="small_business">Small Business</option>
+        </select><br><br>
+      </fieldset>
+
+      <fieldset>
+        <legend>Security Agreement</legend>
+
+        <input type="checkbox" id="agreement" name="agreement" required>
+        <label for="agreement">
+          I agree to keep my login credentials private and secure.
+        </label><br><br>
+      </fieldset>
+
+      <button type="submit">Register</button>
+      <button type="reset">Clear</button>
+
+    </form>
+  </main>
+</section>
+</div>
+
+  <footer>
+    <p><small>© 2026 Smart Tax Solutions. All rights reserved.</small></p>
+  </footer>
+  <script src="js/script.js"></script>
+</body>
+</html>
